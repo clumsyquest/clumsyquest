@@ -1,4 +1,4 @@
-### Hi 👋 — Cheick Hamed DIALLO
+### Hi  — Cheick Hamed DIALLO
 
 Embedded-systems engineer in training — double degree @ **École Centrale de Nantes** 🇫🇷
 (embedded systems), electronics @ **École Hassania des Travaux Publics (EHTP)** 🇲🇦.
@@ -23,6 +23,9 @@ protection** — the long-term goal I'm building toward.
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![STMicroelectronics](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+![Espressif](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 
 <br>
 
